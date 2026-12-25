@@ -6,4 +6,4 @@
 
 ## 来源与使用说明
 
-基于 [Galaxy Christmas Tree](https://github.com/zwxll/galaxy-christmas-tree) 二次创作。原作者 zwxll，抖音号 Vvxxx1223。此版本加入拆信流程，调整了运镜、光粒跟随与星云转场。转载、二次创作和展示请保留原作者、仓库链接和抖音号，并遵守原仓库的使用条件。Three.js 的许可声明保留在 index.html 内。此仓库未单独授予整套作品 MIT 许可。
+基于 [Galaxy Christmas Tree](https://github.com/zwxll/galaxy-christmas-tree) 二次创作。此版本加入拆信流程，调整了运镜、光粒跟随与星云转场。转载、并遵守原仓库的使用条件。Three.js 的许可声明保留在 index.html 内。此仓库未单独授予整套作品 MIT 许可。
